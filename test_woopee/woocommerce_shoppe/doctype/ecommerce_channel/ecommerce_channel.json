@@ -1,0 +1,139 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:shop_id",
+ "creation": "2026-04-01 11:19:39.057583",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "shop_id",
+  "type",
+  "shop_name",
+  "shop_code",
+  "warehouse",
+  "update_stock",
+  "order_sync",
+  "column_break_gfqw",
+  "token_expiry",
+  "webhook_secret",
+  "connection_status",
+  "item_synchronization_status",
+  "last_sync_at",
+  "access_token",
+  "refresh_token"
+ ],
+ "fields": [
+  {
+   "fieldname": "shop_id",
+   "fieldtype": "Data",
+   "label": "Shop ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Select",
+   "label": "Platform",
+   "options": "Shopee\nTiktok"
+  },
+  {
+   "fieldname": "shop_name",
+   "fieldtype": "Data",
+   "label": "Shop Name"
+  },
+  {
+   "fieldname": "shop_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Shop Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "token_expiry",
+   "fieldtype": "Datetime",
+   "label": "Token Expiry"
+  },
+  {
+   "fieldname": "webhook_secret",
+   "fieldtype": "Data",
+   "label": "Webhook Secret"
+  },
+  {
+   "fieldname": "connection_status",
+   "fieldtype": "Select",
+   "label": "Connection Status",
+   "options": "\nConnected\nNot Connected",
+   "read_only": 1
+  },
+  {
+   "fieldname": "item_synchronization_status",
+   "fieldtype": "Select",
+   "label": "Item Synchronization Status",
+   "options": "Ch\u01b0a \u0111\u1ed3ng b\u1ed9\n\u0110\u1ed3ng b\u1ed9 m\u1ed9t ph\u1ea7n\n\u0110\u1ed3ng b\u1ed9 ho\u00e0n th\u00e0nh"
+  },
+  {
+   "default": "0",
+   "fieldname": "update_stock",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Update Stock"
+  },
+  {
+   "fieldname": "column_break_gfqw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "order_sync",
+   "fieldtype": "Select",
+   "label": "Order Sync"
+  },
+  {
+   "fieldname": "last_sync_at",
+   "fieldtype": "Datetime",
+   "label": "Last Sync At"
+  },
+  {
+   "fieldname": "access_token",
+   "fieldtype": "Data",
+   "label": "Access Token"
+  },
+  {
+   "fieldname": "refresh_token",
+   "fieldtype": "Data",
+   "label": "Refresh Token"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-01 16:53:15.875970",
+ "modified_by": "Administrator",
+ "module": "Woocommerce Shoppe",
+ "name": "Ecommerce Channel",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
